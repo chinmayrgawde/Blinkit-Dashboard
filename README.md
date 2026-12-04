@@ -39,4 +39,4 @@ Customer Experience Tracking: Connects product categories and outlet types direc
 
 
 # Screenshorts/Demo
-![Dashboard Preview]https://github.com/chinmayrgawde/Blinkit-Dashboard/blob/main/Blink_Dashboard_Ss.PNG
+![Dashboard Preview](https://github.com/chinmayrgawde/Blinkit-Dashboard/blob/main/Blink_Dashboard_Ss.PNG)
